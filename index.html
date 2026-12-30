@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore flexible pricing plans for your projects and teams.">
+    <title>Pricing Plans | Choose Your Plan</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="pricing-section">
+
+        <header class="header">
+            <span class="tagline">SIMPLE & TRANSPARENT</span>
+            <h1>Choose Your Perfect Plan</h1>
+            <p class="subtitle">
+                Flexible pricing designed to help you grow.
+            </p>
+
+            <div class="billing-toggle">
+                <button id="monthly" class="active"
+                    aria-pressed="true">Monthly</button>
+                <button id="yearly"
+                    aria-pressed="false">Yearly</button>
+            </div>
+
+            <p class="save-text">Save up to 20% with yearly billing!</p>
+        </header>
+
+        <section class="pricing-cards">
+
+            <article class="card">
+                <h2>Starter</h2>
+                <p class="description">Perfect for getting started.</p>
+
+                <div class="price">
+                    ₹<span class="amount"
+                        data-monthly="299"
+                        data-yearly="2870">299</span>
+                    <span class="unit">/ month</span>
+                </div>
+
+                <ul>
+                    <li>5 Projects</li>
+                    <li>Basic Analytics</li>
+                    <li>5 GB Storage</li>
+                    <li>Email Support</li>
+                    <li>Basic Templates</li>
+                </ul>
+
+                <button class="plan-btn">Get Started</button>
+            </article>
+
+            <article class="card popular">
+                <span class="badge">MOST POPULAR</span>
+
+                <h2>Pro</h2>
+                <p class="description">For growing professionals.</p>
+
+                <div class="price">
+                    ₹<span class="amount"
+                        data-monthly="599"
+                        data-yearly="5750">599</span>
+                    <span class="unit">/ month</span>
+                </div>
+
+                <ul>
+                    <li>Unlimited Projects</li>
+                    <li>Advanced Analytics</li>
+                    <li>50 GB Storage</li>
+                    <li>Priority Support</li>
+                    <li>Premium Templates</li>
+                </ul>
+
+                <button class="plan-btn">Choose Pro</button>
+            </article>
+
+            <article class="card">
+                <h2>Team</h2>
+                <p class="description">For teams and businesses.</p>
+
+                <div class="price">
+                    ₹<span class="amount"
+                        data-monthly="999"
+                        data-yearly="9590">999</span>
+                    <span class="unit">/ month</span>
+                </div>
+
+                <ul>
+                    <li>Unlimited Projects</li>
+                    <li>Team Collaboration</li>
+                    <li>200 GB Storage</li>
+                    <li>24/7 Support</li>
+                    <li>Custom Templates</li>
+                </ul>
+
+                <button class="plan-btn">Choose Team</button>
+            </article>
+
+        </section>
+
+        <footer>
+            <p>© 2026 Pricing Plans. Designed for your growth.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
